@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Barbearia Estilo — Corte & Barba</title>
+    <meta name="description" content="Barbearia Estilo — cortes clássicos e modernos, barbas e cuidados masculinos." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <div class="brand">
+                <div class="logo"><img src="logo.jpg" alt="logo"></div>
+                <div>
+                    <div style="font-weight:700">Barbearia Estilo</div>
+                    <div style="font-size:12px;color:var(--muted)">Cortes • Barbas • Estilo</div>
+                </div>
+            </div>
+            <nav>
+                <a href="#servicos">Serviços</a>
+                <a href="#galeria">Galeria</a>
+                <a href="#contato">Contato</a>
+                <a href="#">Agende</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <div class="hero-left">
+                <h1>Seu corte. Sua atitude.</h1>
+                <p>Barbearia Estilo combina técnicas clássicas e cortes modernos para realçar sua personalidade.
+                    Ambiente acolhedor, profissionais experientes e cuidado em cada detalhe.</p>
+                <div class="cta-row">
+                    <button class="btn">Agendar agora</button>
+                    <button class="btn secondary">Ver serviços</button>
+                </div>
+            </div>
+
+            <aside class="hero-right">
+                <div class="card profile">
+                    <img class="barber" src="arthur.jpeg" alt="Barbeiro">
+                    <div>
+                        <h3>Equipe experiente</h3>
+                        <p class="small">Barbeiros especializados em cortes clássicos, fades, navalha e design de barba.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h4 style="margin:0 0 8px">Promoção do mês</h4>
+                    <p class="small">Corte + Barba por R$ 79,90 às terças e quintas — válida até o fim do mês. <strong
+                            style="color:var(--accent)">Reserve já</strong>.</p>
+                </div>
+
+                <div class="card" style="display:flex;gap:12px;align-items:center;justify-content:space-between">
+                    <div>
+                        <div class="small">Horário</div>
+                        <div style="font-weight:700">Seg — Sex • 08:00 — 20:00</div>
+                        <div style="font-weight:700">Sab — Dom • 09:00 — 19:00</div>
+                    </div>
+                    <div style="text-align:right">
+                        <div class="small">Telefone</div>
+                        <div style="font-weight:700">(11) 99999-9999</div>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <section id="servicos" class="services">
+            <div class="service card">
+                <h4>Corte Masculino</h4>
+                <p class="small">Cortes modernos e clássicos, com acabamento detalhado e finalização na navalha.</p>
+                <div style="margin-top:10px;font-weight:700">R$ 45 — R$ 70</div>
+            </div>
+
+            <div class="service card">
+                <h4>Barba & Design</h4>
+                <p class="small">Modelagem, hidratação e acabamento com navalha para deixar sua barba impecável.</p>
+                <div style="margin-top:10px;font-weight:700">R$ 30 — R$ 55</div>
+
+            </div>
+
+            <div class="service card">
+                <h4>Pacote Premium</h4>
+                <p class="small">Corte completo + barba + tratamento capilar com produtos premium.</p>
+                <div style="margin-top:10px;font-weight:700">R$ 120</div>
+                <button class="btn secondary back-section">⬆️ Voltar ao topo</button>
+            </div>
+
+        </section>
+        <section class="about-gallery">
+            <div class="about card">
+                <h3>Sobre nós</h3>
+                <p class="small">Fundada com a missão de oferecer um serviço masculino autêntico, a Barbearia Estilo une
+                    técnica e atendimento personalizado. Ambiente pensado para seu conforto, bebidas e música
+                    selecionada.</p>
+                <ul class="small" style="margin-top:12px">
+                    <li>Produtos profissionais</li>
+                    <li>Atendimento personalizado</li>
+                    <li>Agendamento online e por telefone</li>
+                </ul>
+                <button class="btn secondary back-section">⬆️ Voltar ao topo</button>
+            </div>
+
+            <div id="galeria" class="gallery">
+                <div class="gallery-row">
+                    <img src="corte1.jpeg" alt="gal1">
+                    <img src="corte2.jpeg" alt="gal2">
+                </div>
+                <div class="gallery-row">
+                    <img src="corte3.jpeg" alt="gal3">
+                    <img src="corte4.jpeg" alt="gal4">
+                </div>
+                <button class="btn secondary back-section">⬆️ Voltar ao topo</button>
+            </div>
+        </section>
+
+        <section id="contato" class="contact">
+            <div class="card form-card">
+                <h2>Agende seu horário 💈</h2>
+                <p class="small">Preencha o formulário abaixo e entraremos em contato para confirmar seu atendimento.
+                </p>
+
+                <form class="form">
+                    <input type="text" placeholder="Seu nome">
+                    <input type="tel" placeholder="(11) 99999-9999">
+                    <select class="service-1">
+                        <option selected disabled>Escolha um serviço</option>
+                        <option>Corte masculino</option>
+                        <option>Barba completa</option>
+                        <option>Corte + Barba</option>
+                        <option>Tratamento capilar</option>
+                    </select>
+                    <br>
+                    <textarea placeholder="Observações (opcional)" rows="3"></textarea>
+                    <br>
+                    <br>
+                    <button type="submit" class="btn">Enviar Agendamento</button>
+                </form>
+
+
+            </div>
+        </section>
+
+        <footer>
+            <div class="small">© <strong>Barbearia Estilo</strong> — Todos os direitos reservados</div>
+            <div class="small">Feito com carinho • <span style="color:var(--accent)">Barba & Estilo</span></div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
